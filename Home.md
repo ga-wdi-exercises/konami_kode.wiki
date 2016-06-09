@@ -10,4 +10,11 @@
 
 ## You Do
 
-Add a Konami Code easter egg to a webpage! When the code is entered anywhere on the page, the user should get some sort of visual feedback -- even just a simple `alert("You found me!")`.
+Add a Konami Code easter egg to a webpage!
+
+## Goals
+
+- When the code is entered anywhere on the page, the user should get some sort of visual feedback -- even just a simple `alert("You found me!")`.
+- If a key not present in the code is pressed (e.g. the `H` key), the user must start over.
+- If a key present in the code is pressed out of order (e.g. `B` before `A`), the user must start over.
+- When the code is entered, the page then "resets" and the user may enter the code again.
