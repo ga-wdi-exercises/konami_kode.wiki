@@ -4,7 +4,7 @@
 
 > During the title screen before the game demo begins, the player could press the following sequence of buttons on the game controller to enable the cheat: `↑ ↑ ↓ ↓ ← → ← → B A`
 
-> The code has also found a place in popular culture as a reference to the third generation of video game consoles. The code is also present as an Easter egg on a number of websites
+> The code has also found a place in popular culture as a reference to the third generation of video game consoles. The code is also present as an Easter egg on a number of websites.
 
 > -- [Wikipedia](https://en.wikipedia.org/wiki/Konami_Code)
 
